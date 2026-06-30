@@ -1,5 +1,6 @@
 # XHS Top Goods Dashboard
 
-This repository hosts a single-file GitHub Pages dashboard generated from weekly Xiaohongshu top-goods ranking spreadsheets.
+This repository hosts Xiaohongshu top-goods ranking dashboards.
 
-Open `index.html` locally or publish this repository with GitHub Pages.
+- Main dashboard: `index.html`
+- Fine-category Top500 dashboards: `fine-top500/index.html`

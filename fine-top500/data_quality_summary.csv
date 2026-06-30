@@ -1,0 +1,15 @@
+﻿metric,value,note
+source_rows,64473,原始周榜行数
+dedup_product_week_rows,64473,商品-周去重后行数
+product_count,12276,商品数
+merchant_count,2543,商家数
+duplicated_product_week_rows,0,同商品同周跨源重复原始行数
+products_睡衣,2116,最终分析类目商品数
+products_围巾,2328,最终分析类目商品数
+products_文胸,1807,最终分析类目商品数
+products_塑身衣,1088,最终分析类目商品数
+products_袜子,1913,最终分析类目商品数
+products_五类之外机会池,3024,最终分析类目商品数
+action_原类目保留,8402,归类动作商品数
+action_五类之外机会池,3024,归类动作商品数
+action_迁移入本类目,850,归类动作商品数
